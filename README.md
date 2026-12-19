@@ -32,6 +32,8 @@ Most student portfolios drown in half-finished clones. I took the opposite bet: 
 **Hackathon Ships Outside the Comfort Zone**
 * [**Tether**](https://github.com/harishwaranvijayakumar-code/tether) — Zero-egress Atlassian Forge (`nodejs24.x`) app sealing Confluence spec terms to Jira sign-offs with `SHA-256`, `rovo:agent`, and `rovo:mcp`. Typo-immune; auto-blocks launch gates on material drift. *(Codegeist 2026)*
 * [**Handoff**](https://harishwaranvijayakumar-code.github.io/handoff/) — Browser-native Open Agentic Web (`MVP Profile 0.3`) itinerary domino re-router bridging 5 peer sites over `postMessage` RPC with an explicit approval gate. *(Open Agentic Web Challenge)*
+* [**Hardline**](https://hardline-web.onrender.com) · [Code](https://github.com/harishwaranvijayakumar-code/hardline) — Deterministic `BigInt` pricing firewall, HMAC KYA gate, and SHA-256 audit control plane defending seller margins against agent promo stacking and prompt injection. *(Zyrelyx Global AI Hackathon)*[span_0](start_span)[span_0](end_span)
+* [**Tell**](https://harishwaranvijayakumar-code.github.io/tell/) · [Code](https://github.com/harishwaranvijayakumar-code/tell) — Opening-round (`0:00–0:25`) utility timing scrubber, orbital dial, and 3-line counter-call cue card with client-side JSON schema validation. *(Cloud9 x JetBrains: Sky's The Limit Hackathon 2026)*[span_1](start_span)[span_1](end_span)
 
 ---
 
