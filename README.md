@@ -2,7 +2,7 @@
 
 **0→1 Distributed Systems & AI-Agent Infra.**
 
-I build against the hair-on-fire bugs that break prod when traffic spikes or LLMs get tools: runaway token burn, silent state drift, `p99` tail stalls, leaked customer PII, and unverified mutations. **18 shipped repos** (**17 live URLs**) — every core mechanism is wrapped in atomic invariants, backed by a fault-injection harness, and shipped with receipts.
+I build against the hair-on-fire bugs that break prod when traffic spikes or LLMs get tools: runaway token burn, silent state drift, `p99` tail stalls, leaked customer PII, and unverified mutations. **20 shipped repos** (**19 live URLs**) — every core mechanism is wrapped in atomic invariants, backed by a fault-injection harness, and shipped with receipts.
 
 [Portfolio](https://harishwaranv.github.io) · [LinkedIn](https://www.linkedin.com/in/harishwaran-vijayakumar) · [Email](mailto:harishwaranvijayakumar33@gmail.com)
 
@@ -14,7 +14,7 @@ Most student portfolios drown in half-finished clones. I took the opposite bet: 
 
 * **11 TypeScript + Redis Lua proxies** — 5 **Hono** data-plane proxies (`Spillway`, `Overtake`, `Meridian`, `Sluice`, `Tally`) + 6 **Nest.js / Express** control-and-wire proxies (`Stopcock`, `Vouch`, `Cloak`, `Cinch`, `Readloom`, `Splice`). Same Next.js 15 live SSE control deck, same atomic Lua + `memory-fallback` engine — fast loop from idea → chaos test → live URL.
 * **5 Python / Django backends** — real PostgreSQL, OpenSearch, Jaeger Query, GitHub webhooks, and lease-backed workers (`IndexForge`, `Causality`, `LedgerFlow`, `FlowPilot`, `Saffron`).
-* **2 ecosystem / hackathon builds** — zero-egress Atlassian Forge (`Tether`) and cross-site `postMessage` RPC (`Handoff`).
+* **4 ecosystem / hackathon builds** — zero-egress Atlassian Forge (`Tether`), cross-site `postMessage` RPC (`Handoff`), deterministic `BigInt` pricing firewall (`Hardline`), and `0:00–0:25` utility timing scrubber (`Tell`)[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
 
 ---
 
@@ -32,8 +32,8 @@ Most student portfolios drown in half-finished clones. I took the opposite bet: 
 **Hackathon Ships Outside the Comfort Zone**
 * [**Tether**](https://github.com/harishwaranvijayakumar-code/tether) — Zero-egress Atlassian Forge (`nodejs24.x`) app sealing Confluence spec terms to Jira sign-offs with `SHA-256`, `rovo:agent`, and `rovo:mcp`. Typo-immune; auto-blocks launch gates on material drift. *(Codegeist 2026)*
 * [**Handoff**](https://harishwaranvijayakumar-code.github.io/handoff/) — Browser-native Open Agentic Web (`MVP Profile 0.3`) itinerary domino re-router bridging 5 peer sites over `postMessage` RPC with an explicit approval gate. *(Open Agentic Web Challenge)*
-* [**Hardline**](https://hardline-web.onrender.com) · [Code](https://github.com/harishwaranvijayakumar-code/hardline) — Deterministic `BigInt` pricing firewall, HMAC KYA gate, and SHA-256 audit control plane defending seller margins against agent promo stacking and prompt injection. *(Zyrelyx Global AI Hackathon)*[span_0](start_span)[span_0](end_span)
-* [**Tell**](https://harishwaranvijayakumar-code.github.io/tell/) · [Code](https://github.com/harishwaranvijayakumar-code/tell) — Opening-round (`0:00–0:25`) utility timing scrubber, orbital dial, and 3-line counter-call cue card with client-side JSON schema validation. *(Cloud9 x JetBrains: Sky's The Limit Hackathon 2026)*[span_1](start_span)[span_1](end_span)
+* [**Hardline**](https://hardline-web.onrender.com) · [Code](https://github.com/harishwaranvijayakumar-code/hardline) — Seller-side deterministic `BigInt` pricing firewall, HMAC KYA gate, and SHA-256 audit ledger. `0` floor violations across `1,000` runs (`7,688` solves/sec; `9/9` passing tests). *(Zyrelyx Global AI Hackathon)*[span_2](start_span)[span_2](end_span)
+* [**Tell**](https://harishwaranvijayakumar-code.github.io/tell/) · [Code](https://github.com/harishwaranvijayakumar-code/tell) — Deterministic opening-round (`0:00–0:25`) utility timing scrubber, orbital dial, and 3-line counter-call cue card with live JSON validation (`12/12` passing tests). *(Cloud9 x JetBrains: Sky's The Limit Hackathon 2026)*[span_3](start_span)[span_3](end_span)
 
 ---
 
@@ -49,7 +49,7 @@ Dual-writes and ambiguous timeouts bite every backend team. I built the same cor
 
 ---
 
-### All 18 Shipped Repos
+### All 20 Shipped Repos
 
 **I. Infra, Tail Latency & State Correctness**
 * **Spillway** · Adaptive AIMD priority load shedder ([Live](https://spillway.onrender.com) · [Code](https://github.com/harishwaranvijayakumar-code/spillway))
@@ -67,6 +67,7 @@ Dual-writes and ambiguous timeouts bite every backend team. I built the same cor
 * **Cinch** · Pin-preserving context compactor & Lua headroom gate ([Live](https://cinch-oqhz.onrender.com) · [Code](https://github.com/harishwaranvijayakumar-code/cinch)) — `−87.95%` token footprint, `0/360` overflows, `4,680/4,680` invariants kept (vs. `81.54%` FIFO)
 * **Splice** · Copy-on-write `SHA-256` trajectory debugger & replay store ([Live](https://splice-sqvi.onrender.com) · [Code](https://github.com/harishwaranvijayakumar-code/splice)) — `50.0%` step reuse (`k = 4`), `686,400` tokens saved (`48.3%`), `0/480` prefix drift
 * **Saffron** · Approval-gated AI workflow control plane ([Live](https://saffron-lp0q.onrender.com) · [Code](https://github.com/harishwaranvijayakumar-code/saffron)) — `136` passing tests, fail-closed GitHub read allowlists
+* **Hardline** · Seller-side `BigInt` pricing firewall, HMAC KYA gate & audit ledger ([Live](https://hardline-web.onrender.com) · [Code](https://github.com/harishwaranvijayakumar-code/hardline)) — `0` floor violations / `1,000` runs; `7,688` solves/sec; *Zyrelyx Global AI Hackathon*[span_4](start_span)[span_4](end_span)
 
 **III. Diagnostics, Control Planes & Protocol Builds**
 * **Causality** · Differential distributed-trace latency analyzer ([Live](https://causality-x0qi.onrender.com) · [Code](https://github.com/harishwaranvijayakumar-code/causality))
@@ -74,6 +75,7 @@ Dual-writes and ambiguous timeouts bite every backend team. I built the same cor
 * **FlowPilot** · GitHub webhook & lease-backed workflow analyzer ([Live](https://flowpilot-642g.onrender.com) · [Code](https://github.com/harishwaranvijayakumar-code/flowpilot))
 * **Tether** · Zero-egress Confluence ↔ Jira sign-off governance ([Code](https://github.com/harishwaranvijayakumar-code/tether)) — *Codegeist 2026*
 * **Handoff** · Cross-site schedule domino re-router via `postMessage` RPC ([Live](https://harishwaranvijayakumar-code.github.io/handoff/)) — *Open Agentic Web Challenge*
+* **Tell** · Deterministic opening-round utility timing scrubber & cue card ([Live](https://harishwaranvijayakumar-code.github.io/tell/) · [Code](https://github.com/harishwaranvijayakumar-code/tell)) — *Cloud9 x JetBrains: Sky's The Limit Hackathon 2026*[span_5](start_span)[span_5](end_span)
 
 ---
 
@@ -81,14 +83,14 @@ Dual-writes and ambiguous timeouts bite every backend team. I built the same cor
 
 * **Benchmarks are controlled, not prod SLAs:** The 11 Redis Lua harnesses inject synthetic faults locally against their own unguarded baselines (with `memory-fallback`). They prove the mechanism works under stated assumptions—not multi-region internet weather.
 * **Free-tier demos sleep:** Live apps run on Render's free web tier, so give cold links a few seconds to wake up. On `IndexForge`, `LedgerFlow`, and `FlowPilot`, background workers run inline or on scheduled triggers instead of always-on daemons.
-* **Honest blast-radius limits:** `Causality` compares medians (not `p95`/`p99` significance or causal proof); `LedgerFlow` simulates external settlement (zero real money or PCI scope); `Saffron` keeps mutating external writes simulated and approval-gated.
+* **Honest blast-radius limits:** `Causality` compares medians (not `p95`/`p99` significance or causal proof); `LedgerFlow` simulates external settlement (zero real money or PCI scope); `Saffron` keeps mutating external writes simulated and approval-gated; `Hardline` uses synthetic catalog data with in-memory state that resets on restart[span_6](start_span)[span_6](end_span).
 
 ---
 
 ### Stack & Papers I Built From
 
 * **Code & Runtimes:** TypeScript (`Node 22`), Python (`3.12–3.14`), SQL, Redis Lua (`EVAL` / `EVALSHA`)
-* **Infra & Frameworks:** PostgreSQL 17, OpenSearch 3.9, Upstash Redis, Jaeger, Hono, Nest.js, Express, Django 5.2, Gunicorn, Next.js 15, Atlassian Forge (`nodejs24.x`, Rovo Agent, MCP)
+* **Infra & Frameworks:** PostgreSQL 17, OpenSearch 3.9, Upstash Redis, Jaeger, Hono, Nest.js, Express, Django 5.2, Gunicorn, Next.js 15 / 16.5.3, Atlassian Forge (`nodejs24.x`, Rovo Agent, MCP)[span_7](start_span)[span_7](end_span)
 * **CI & Tooling:** `pytest`, `node:test`, Ruff, GitHub Actions, Docker Compose
 * **Foundations:** Dean & Barroso (*The Tail at Scale*, *CACM* 2013) · Mirrokni et al. (*Consistent Hashing with Bounded Loads*) · Little's Law & AIMD · AWS Decorrelated-Jitter Backoff · Event-Time Watermarks & Retractions
 
